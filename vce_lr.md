@@ -43,12 +43,12 @@
 
 <table width="100%" cellspacing="0" cellpadding="8" border="1" style="border-collapse: collapse; border: 1px solid black; width: 100%;">
   <tr>
-    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР. 1</td>
-    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 2</td>
-    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 3</td>
-    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 4</td>
-    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 5</td>
-    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 6</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">Лаб. р. 1</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">Лаб. р. 2</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">Лаб. р. 3</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">Лаб. р. 4</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">Лаб. р. 5</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">Лаб. р. 6</td>
   </tr>
   <tr>
     <td style="border: 1px solid black;">&nbsp;<br>&nbsp;</td>
