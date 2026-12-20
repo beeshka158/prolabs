@@ -23,6 +23,8 @@
 
 <div align="right">
 
+<div style="display: inline-block; text-align: left;">
+
 Выполнила:  
 студентка группы УТС-251т;  
 Зайцева П. Е.
@@ -34,11 +36,13 @@
 
 </div>
 
+</div>
+
 <br><br>
 
 <div align="center">
 
-<table>
+<table width="100%">
   <tr>
     <td align="center">ЛР 1</td>
     <td align="center">ЛР 2</td>
