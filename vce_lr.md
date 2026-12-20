@@ -1,3 +1,76 @@
+<br>
+
+<div align="center">
+
+Министерство науки и высшего образования РФ
+
+Федеральное государственное бюджетное образовательное учреждение  
+высшего образования
+
+«Омский государственный технический университет»
+
+Кафедра «Автоматизация и робототехника»
+
+<br><br><br><br>
+
+Отчёт
+
+По дисциплине «Программирование на языке Python»
+
+Лабораторная работа № 1
+
+«Настройка рабочей среды и базовый синтаксис»
+
+</div>
+
+<br><br><br><br>
+
+<div align="right">
+
+<div style="display: inline-block; text-align: left;">
+
+Выполнила:  
+студентка группы УТС-251т;  
+Зайцева П. Е.
+
+<br>
+
+Проверил: доц., к.н.  
+Ситников Д. В.
+
+</div>
+
+</div>
+
+<br><br>
+
+<div align="center">
+
+<table width="100%" cellspacing="0" cellpadding="8" border="1" style="border-collapse: collapse; border: 1px solid black; width: 100%;">
+  <tr>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 1</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 2</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 3</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 4</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 5</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 6</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid black;">&nbsp;<br>&nbsp;</td>
+    <td style="border: 1px solid black;">&nbsp;<br>&nbsp;</td>
+    <td style="border: 1px solid black;">&nbsp;<br>&nbsp;</td>
+    <td style="border: 1px solid black;">&nbsp;<br>&nbsp;</td>
+    <td style="border: 1px solid black;">&nbsp;<br>&nbsp;</td>
+    <td style="border: 1px solid black;">&nbsp;<br>&nbsp;</td>
+  </tr>
+</table>
+
+<br>
+
+Омск 2026
+
+</div>
+
 ## Лабораторная работа № 1 «Настройка рабочей среды и базовый синтаксис»
 
 ## Цель работы
