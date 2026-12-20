@@ -2,10 +2,9 @@
 
 <div align="center">
 
-Министерство науки и высшего образования РФ
+Министерство науки и высшего образования Российской Федерации
 
-Федеральное государственное бюджетное образовательное учреждение  
-высшего образования
+Федеральное государственное автономное образовательное учреждение высшего образования
 
 «Омский государственный технический университет»
 
@@ -13,17 +12,13 @@
 
 <br><br><br><br>
 
-Отчёт
+Отчеты по лабораторным работам
 
 По дисциплине «Программирование на языке Python»
 
-Лабораторная работа № 1
-
-«Настройка рабочей среды и базовый синтаксис»
-
 </div>
 
-<br><br><br><br>
+<br><br><br>
 
 <div align="right">
 
@@ -35,7 +30,7 @@
 
 <br>
 
-Проверил: доц., к.н.  
+Проверил: доц., К. н.  
 Ситников Д. В.
 
 </div>
@@ -48,12 +43,12 @@
 
 <table width="100%" cellspacing="0" cellpadding="8" border="1" style="border-collapse: collapse; border: 1px solid black; width: 100%;">
   <tr>
-    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 1</td>
-    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 2</td>
-    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 3</td>
-    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 4</td>
-    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 5</td>
-    <td align="center" style="border: 1px solid black; width: 16.66%;">ЛР 6</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">Лаб. раб. 1</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">Лаб. раб. 2</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">Лаб. раб. 3</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">Лаб. раб. 4</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">Лаб. раб. 5</td>
+    <td align="center" style="border: 1px solid black; width: 16.66%;">Лаб. раб. 6</td>
   </tr>
   <tr>
     <td style="border: 1px solid black;">&nbsp;<br>&nbsp;</td>
